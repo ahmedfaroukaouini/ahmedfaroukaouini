@@ -1,4 +1,5 @@
 {
+  "username": "ahmedfaroukaouini",
   "widgets": [
     {
       "widgetId": "header",
@@ -11632,5 +11633,10 @@
     "themeMode": "dark",
     "templateStyle": "native"
   },
-  "templateId": "terminal"
+  "templateId": "terminal",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1797369766283_c59n2",
+    "updatedAt": "2026-12-15T21:22:49.054Z"
+  }
 }
